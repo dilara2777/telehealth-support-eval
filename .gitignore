@@ -2,3 +2,9 @@
 *.bak
 *.bak2
 package-lock.json
+COMMANDS.md
+.deepeval/
+.pytest_cache/
+__pycache__/
+.venv/
+report.html
